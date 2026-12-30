@@ -34,7 +34,7 @@ export default function Footer() {
               <span className="ft-brand-name">TextUtils</span>
             </div>
             <p className="ft-brand-desc">
-              A browser-native text laboratory. 61 tools. Zero uploads.
+              A browser-native text laboratory. 59 tools. Zero uploads.
               Everything runs locally — your text stays yours.
             </p>
             <div className="ft-social">

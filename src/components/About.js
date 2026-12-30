@@ -39,7 +39,7 @@ function Reveal({ children, delay = 0, className = "" }) {
 
 /* ── Data ── */
 const stats = [
-  { value: "61", label: "Tools" },
+  { value: "59", label: "Tools" },
   { value: "7", label: "Categories" },
   { value: "0", label: "Data sent" },
   { value: "100%", label: "Free forever" },
@@ -106,7 +106,7 @@ export default function About() {
 
         <p className="ab-hero-tagline">
           A browser-native text laboratory. No accounts, no uploads, no
-          telemetry — just your text and 61 tools that work at the speed of
+          telemetry — just your text and 59 tools that work at the speed of
           thought.
         </p>
 

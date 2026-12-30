@@ -481,7 +481,7 @@ export default function TextForm() {
             <em>Your tools.</em>
           </h1>
           <p className="home-hero-sub">
-            61 tools. Zero uploads. Everything runs in your browser.
+            59 tools. Zero uploads. Everything runs in your browser.
           </p>
         </div>
       </div>

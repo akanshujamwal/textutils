@@ -24,7 +24,7 @@
 
 ## 1. Project Overview
 
-TextUtils is a browser-native text processing application built with React 18. All 61 tools execute entirely on the client side — no data is transmitted to any server at any point.
+TextUtils is a browser-native text processing application built with React 18. All 59 tools execute entirely on the client side — no data is transmitted to any server at any point.
 
 **Core design principles:**
 
@@ -69,7 +69,7 @@ textutils/
 │   │
 │   └── components/
 │       ├── Navbar.jsx        # Top nav — theme toggle, active route via useLocation()
-│       ├── TextForm.jsx      # Main editor — 61 tools, stats, undo, clipboard, toasts
+│       ├── TextForm.jsx      # Main editor — 59 tools, stats, undo, clipboard, toasts
 │       ├── ToolsPage.jsx     # Browse & search all tools by category
 │       ├── About.jsx         # Editorial about — ticker, stats, IntersectionObserver
 │       ├── Contact.jsx       # Formspree contact form with full validation

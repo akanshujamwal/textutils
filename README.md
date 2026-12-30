@@ -1,15 +1,15 @@
 # TextUtils — Browser-Native Text Laboratory
 
-> **61 tools. Zero uploads. Everything runs in your browser — your text stays yours.**
+> **59 tools. Zero uploads. Everything runs in your browser — your text stays yours.**
 
-TextUtils is a fast, free, and privacy-first **React text processing application** that helps you manipulate, format, analyze, and transform text instantly. All 61 tools run entirely on the client side — no data is ever sent to any server.
+TextUtils is a fast, free, and privacy-first **React text processing application** that helps you manipulate, format, analyze, and transform text instantly. All 59 tools run entirely on the client side — no data is ever sent to any server.
 
 Built to demonstrate modern React patterns, editorial UI design, and component-driven architecture.
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=flat&logo=bootstrap&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-22c55e?style=flat)
-![Tools](https://img.shields.io/badge/Tools-61-1a73e8?style=flat)
+![Tools](https://img.shields.io/badge/Tools-59-1a73e8?style=flat)
 ![Status](https://img.shields.io/badge/Status-Live-34a853?style=flat)
 
 ---
@@ -67,7 +67,7 @@ Built to demonstrate modern React patterns, editorial UI design, and component-d
 - ⛓️ Chain tools — feed output back as input with "← Use as Input"
 - 💾 Download output as `.txt`
 - 🔔 Toast notifications for every action
-- 🔍 Search across all 61 tools on the Tools page
+- 🔍 Search across all 59 tools on the Tools page
 
 ---
 
@@ -97,7 +97,7 @@ textutils/
 ├── src/
 │   ├── components/
 │   │   ├── Navbar.jsx       # Top nav — theme toggle + active route
-│   │   ├── TextForm.jsx     # Main editor — all 61 tools + stats
+│   │   ├── TextForm.jsx     # Main editor — all 59 tools + stats
 │   │   ├── ToolsPage.jsx    # Browse & search all tools
 │   │   ├── About.jsx        # Editorial about page
 │   │   ├── Contact.jsx      # Formspree contact form

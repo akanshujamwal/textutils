@@ -1,6 +1,6 @@
 # 📖 About TextUtils
 
-**TextUtils** is a browser-native React application with 61 text processing tools — from case conversion and cleanup to Base64 encoding, JSON formatting, data extraction, and more.
+**TextUtils** is a browser-native React application with 59 text processing tools — from case conversion and cleanup to Base64 encoding, JSON formatting, data extraction, and more.
 
 Everything runs **locally in your browser**. No server. No uploads. No tracking. You paste your text, pick a tool, get your result — that's it.
 
@@ -26,7 +26,7 @@ These tasks are scattered across dozens of different websites — most of which 
 |---------|:---------:|:-----------------:|
 | Runs fully offline | ✅ | ❌ |
 | Zero data sent to server | ✅ | ❌ |
-| 61 tools in one place | ✅ | ❌ |
+| 59 tools in one place | ✅ | ❌ |
 | Dark mode | ✅ | Sometimes |
 | Undo support | ✅ | ❌ |
 | Chain tools together | ✅ | ❌ |
@@ -41,7 +41,7 @@ These tasks are scattered across dozens of different websites — most of which 
 The main workspace. An editorial hero header sits above a split editor/preview layout. Pick a category tab, click a tool chip, and the result appears instantly in the preview. Stats update live as you type — words, characters, sentences, paragraphs, reading time, speaking time, and more.
 
 ### 🧰 Tools Directory
-A searchable, browsable grid of all 61 tools organized into 7 color-coded categories. Live search highlights matching substrings across every category simultaneously. Each card links directly into the editor with that tab pre-selected.
+A searchable, browsable grid of all 59 tools organized into 7 color-coded categories. Live search highlights matching substrings across every category simultaneously. Each card links directly into the editor with that tab pre-selected.
 
 ### 👤 About
 An editorial magazine-style page featuring animated stats, a pull quote, a feature grid with decorative numbering, an infinite CSS ticker showing the tech stack, and a developer profile section with scroll-reveal animations powered by `IntersectionObserver`.
